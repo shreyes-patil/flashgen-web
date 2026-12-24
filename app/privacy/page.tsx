@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" effectiveDate="November 28, 2024">
+    <LegalLayout title="Privacy Policy" effectiveDate="December 24, 2026">
       <p className="text-lg leading-relaxed text-muted-foreground">
         FlashGen ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we
         collect, use, and safeguard your information when you use our mobile application.
@@ -38,7 +38,7 @@ export default function PrivacyPolicy() {
         <ul>
           <li>Provide and maintain the FlashGen service</li>
           <li>Authenticate your account and keep it secure</li>
-          <li>Generate flashcard content using AI (OpenAI)</li>
+          <li>Generate flashcard content using AI (Anthropic's Claude)</li>
           <li>Save and sync your flashcard sets across sessions</li>
           <li>Improve our app and user experience</li>
         </ul>
@@ -62,7 +62,7 @@ export default function PrivacyPolicy() {
             <strong>Google Sign-In:</strong> For authentication (subject to Google's Privacy Policy)
           </li>
           <li>
-            <strong>OpenAI API:</strong> To generate flashcard content from your input topics (subject to OpenAI's
+            <strong>Anthropic API (Claude):</strong> To generate flashcard content from your input topics (subject to Anthropic's
             Privacy Policy)
           </li>
           <li>
@@ -70,8 +70,8 @@ export default function PrivacyPolicy() {
           </li>
         </ul>
         <p>
-          When you use FlashGen, your topic inputs are sent to OpenAI's API to generate flashcard content. Please review
-          OpenAI's privacy policy to understand how they handle this data.
+          When you use FlashGen, your topic inputs are sent to Anthropic's API to generate flashcard content. Please review
+          Anthropic's privacy policy to understand how they handle this data.
         </p>
       </Section>
 

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function TermsOfUse() {
   return (
-    <LegalLayout title="Terms of Use" effectiveDate="November 28, 2024">
+    <LegalLayout title="Terms of Use" effectiveDate="December 24, 2026">
       <p className="text-lg leading-relaxed text-muted-foreground">
         Please read these Terms of Use ("Terms") carefully before using the FlashGen mobile application ("App").
       </p>
@@ -41,7 +41,7 @@ export default function TermsOfUse() {
         <ul>
           <li>You retain ownership of the topics you input and the flashcard sets generated.</li>
           <li>
-            By using the App, you grant us permission to process your input topics through AI services (OpenAI) to
+            By using the App, you grant us permission to process your input topics through AI services (Anthropic's Claude) to
             generate flashcards.
           </li>
           <li>You are responsible for ensuring your input topics do not violate any laws or third-party rights.</li>
@@ -61,7 +61,7 @@ export default function TermsOfUse() {
 
       <Section title="6. AI-Generated Content">
         <ul>
-          <li>Flashcard content is generated using artificial intelligence (OpenAI).</li>
+          <li>Flashcard content is generated using artificial intelligence (Anthropic's Claude).</li>
           <li>We do not guarantee the accuracy, completeness, or reliability of AI-generated content.</li>
           <li>You are responsible for verifying the accuracy of flashcard content for your study purposes.</li>
           <li>AI-generated content should not be considered professional advice.</li>
